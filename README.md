@@ -48,10 +48,10 @@ MSc @ İKÇÜ · [medinstech.com](https://medinstech.com) · [LinkedIn](https://
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/SinanTufekci/tabmancer"><img src="https://raw.githubusercontent.com/SinanTufekci/tabmancer/main/docs/banner.svg" alt="tabmancer: Bit, its robot, beside a small dashboard of coding-agent sessions and a chart of the tokens they used over 14 days" width="100%"></a>
+      <a href="https://github.com/SinanTufekci/tabmancer"><img src="https://raw.githubusercontent.com/SinanTufekci/tabmancer/main/docs/banner.svg" alt="tabmancer: Bit, its robot, beside a desktop dashboard of Claude Code, Antigravity and Codex sessions, a live Teams graph with flying message comets, and a 14-day token chart" width="100%"></a>
       <br>
       <b><a href="https://github.com/SinanTufekci/tabmancer">tabmancer</a></b><br>
-      Many Claude Code sessions in many terminals, on one screen: what each one is doing and which one waits for you, and every session brought back where it left off, the ones closed before they were done too. Teams of sessions that talk to each other, a way on past usage limits, and Claude Code Wrapped, your week as a card to share, every Friday. Try it with <code>uvx tabmancer --demo</code>.<br>
+      A desktop (and terminal) dashboard for Claude Code, Antigravity and Codex sessions: see what each one is doing and which one waits for you, bring every session back where it left off after a reboot, run mixed-CLI teams on an interactive live graph, carry on past usage limits, and share your week with Wrapped every Friday. Try it with <code>uvx --from "tabmancer[desktop]" tabmancer --demo</code>.<br>
       <a href="https://pypi.org/project/tabmancer/"><img src="https://img.shields.io/pypi/v/tabmancer?style=flat-square&label=pypi" alt="tabmancer on PyPI"></a> <a href="https://github.com/SinanTufekci/tabmancer/commits"><img src="https://img.shields.io/github/last-commit/SinanTufekci/tabmancer?style=flat-square&label=last%20commit" alt="last commit to SinanTufekci/tabmancer"></a>
     </td>
   </tr>
