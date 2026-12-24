@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" alt="Sinan Tüfekci: mechatronics engineer, robots end to end, from firmware and PCBs to control and the tools around them. Beside the name, a microcontroller sends pulses along copper traces to a driver and a two-link robot arm, with feedback coming back; the arm's pen draws a cycloidal disc among its ring pins, and the disc then turns as a cycloidal drive does." width="100%"></p>
+<p align="center"><img src="assets/header.svg" alt="Sinan Tüfekci: mechatronics engineer, robots end to end, from firmware and PCBs to control and the tools around them. Bit, a small white robot, flies in and lands on the letters of the name, peeks out from behind them, slides down, knocks on the four words from below so that they light up, flies a figure eight on its jetpack and dances beside the name." width="100%"></p>
 
 Mechatronics engineer building robots end-to-end: STM32 firmware, PCBs, control and the desktop tools around them.
 
@@ -48,7 +48,7 @@ MSc @ İKÇÜ · [medinstech.com](https://medinstech.com) · [LinkedIn](https://
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/SinanTufekci/tabmancer"><img src="https://raw.githubusercontent.com/SinanTufekci/tabmancer/main/docs/banner.svg" alt="tabmancer: Bit, its robot, beside a desktop dashboard of Claude Code, Antigravity and Codex sessions, a live Teams graph with flying message comets, and a 14-day token chart" width="100%"></a>
+      <a href="https://github.com/SinanTufekci/tabmancer"><img src="assets/tabmancer.svg" alt="tabmancer: a desktop dashboard of Claude Code, Antigravity and Codex sessions with their states, a 14-day token chart by project, and a live graph of two teams whose sessions send each other messages, one of them asking a question that you answer" width="100%"></a>
       <br>
       <b><a href="https://github.com/SinanTufekci/tabmancer">tabmancer</a></b><br>
       A desktop (and terminal) dashboard for Claude Code, Antigravity and Codex sessions: see what each one is doing and which one waits for you, bring every session back where it left off after a reboot, run mixed-CLI teams on an interactive live graph, carry on past usage limits, and share your week with Wrapped every Friday. Try it with <code>uvx --from "tabmancer[desktop]" tabmancer --demo</code>.<br>
