@@ -11,7 +11,7 @@ MSc @ İKÇÜ · [medinstech.com](https://medinstech.com/en/) · [LinkedIn](http
 **[Kirmen Studio](https://medinstech.com/en/kirmen/)**<br>
 Composite filament winding CAM and 3D simulation for Windows. Hoop, helical and polar winding, checked for coverage, angle, thickness, slip and head reach, with Fanuc, Siemens, Mitsubishi, Heidenhain and ISO output. Its [MCP server](https://github.com/medinstech/kirmen-studio-mcp) works with Claude Code and Antigravity.
 
-<a href="https://pypi.org/project/kirmen-studio-mcp/"><img src="https://img.shields.io/pypi/v/kirmen-studio-mcp?style=flat-square&label=mcp%20server&color=2f6feb" alt="kirmen-studio-mcp on PyPI"></a> <img src="https://img.shields.io/pepy/dt/kirmen-studio-mcp?style=flat-square&label=pypi%20downloads&color=2ea043" alt="total PyPI downloads of kirmen-studio-mcp"><br clear="all">&nbsp;
+<a href="https://pypi.org/project/kirmen-studio-mcp/"><img src="https://img.shields.io/pypi/v/kirmen-studio-mcp?style=flat-square&label=mcp%20server&color=2f6feb" alt="kirmen-studio-mcp on PyPI"></a> <img src="https://img.shields.io/pepy/dt/kirmen-studio-mcp?style=flat-square&label=mcp%20server%20downloads&color=2ea043" alt="total PyPI downloads of the MCP server, kirmen-studio-mcp"><br clear="all">&nbsp;
 
 <a href="https://github.com/medinstech/linkit-studio-releases"><img align="right" src="assets/card-linkit-studio.svg" width="415" alt="LinKit Studio. Build a mechanism, then drive the real one. The five-bar set on its orange grid plate takes the tool round a figure eight, a slider for each motor."></a>
 
