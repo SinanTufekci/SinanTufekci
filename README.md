@@ -6,7 +6,7 @@ MSc @ İKÇÜ · [medinstech.com](https://medinstech.com/en/) · [LinkedIn](http
 
 ## Robotics, hardware & CAM
 
-<a href="https://medinstech.com/en/kirmen/"><img align="right" src="assets/card-kirmen-studio.svg" width="415" alt="Kirmen Studio. Filament winding: G-code and 3D simulation. A pressure vessel on the machine, a hoop layer being wound over its helical layers."></a>
+<a href="https://medinstech.com/en/kirmen/"><img align="right" src="assets/card-kirmen-studio.svg" width="415" alt="Kirmen Studio. Filament winding: G-code and 3D simulation. A gas tank turns on a winding machine while the carriage lays black carbon fibre over it in a helical pattern."></a>
 
 **[Kirmen Studio](https://medinstech.com/en/kirmen/)**<br>
 Composite filament winding CAM and 3D simulation for Windows. Hoop, helical and polar winding, checked for coverage, angle, thickness, slip and head reach, with Fanuc, Siemens, Mitsubishi, Heidenhain and ISO output. Its [MCP server](https://github.com/medinstech/kirmen-studio-mcp) works with Claude Code and Antigravity.

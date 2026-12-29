@@ -5,7 +5,7 @@ window of the application where there is one, and a drawing that moves as the re
 Complete in every frame, and still for those who ask for less motion.
 
 usage: python assets/cards.py <folder with the projects' checkouts>
-(needs Pillow, for the pictures, and film/ for LinKit Studio: see linkit())"""
+(needs Pillow, for the pictures, and film/ for Kirmen Studio and LinKit Studio: see there)"""
 
 import base64
 import io
@@ -19,6 +19,7 @@ from pathlib import Path
 from PIL import Image, ImageEnhance
 
 HERE = Path(__file__).resolve().parent
+FILM = HERE.parent / "film"  # the frames of the two cards that are filmed; not in the repository
 W, H = 840, 420
 SANS = "'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif"
 MONO = "ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, monospace"
@@ -40,6 +41,21 @@ def picture(path, box, wide=1280, light=1.0):
     part.save(out, "WEBP", quality=86, method=6)
     data = base64.b64encode(out.getvalue()).decode()
     return f'<image href="data:image/webp;base64,{data}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>'
+
+
+def shot(folder, name, box, more=""):
+    """A picture out of film/, as an <image> where it belongs on the card."""
+    data = base64.b64encode((FILM / folder / f"{name}.webp").read_bytes()).decode()
+    return f'<image href="data:image/webp;base64,{data}" x="{box[0]}" y="{box[1]}" width="{box[2]}" height="{box[3]}"{more}/>'
+
+
+def reel(folder, boxes, long):
+    """Pictures shown one after another, round and round: (style, scene). Each stays a hair longer than its turn, so that
+    there is never a moment without one."""
+    count = len(boxes)
+    style = (f"@keyframes shown{{0%{{visibility:visible}}{100 / count + .05:.4f}%,100%{{visibility:hidden}}}}"
+             f".f{{visibility:hidden;animation:shown {long}s step-end infinite}}.f:first-child{{visibility:visible}}")
+    return style, "<g>" + "".join(shot(folder, f"{k:03}", box, f' class="f" style="animation-delay:{long * k / count - long:.4f}s"') for k, box in enumerate(boxes)) + "</g>"
 
 
 def card(name, line, scene, about, style="", defs="", shade=0.0):
@@ -121,13 +137,9 @@ def cycloidgen(_):
 def linkit(_):
     """What stands still is one picture, and the arms are one a frame. The pictures are in film/, which is not in the
     repository: they are rendered by LinKit Studio itself, its own solver taking the tool round a figure eight."""
-    film, long = HERE.parent / "film", 8
-    told = json.loads((film / "film.json").read_text())
+    long = 8
+    told = json.loads((FILM / "film.json").read_text())
     tips, count = told["tip"], len(told["tip"])
-
-    def shot(name, box, more=""):
-        data = base64.b64encode((film / f"{name}.webp").read_bytes()).decode()
-        return f'<image href="data:image/webp;base64,{data}" x="{box[0]}" y="{box[1]}" width="{box[2]}" height="{box[3]}"{more}/>'
 
     def moves(name, places):
         """Through all the places and back to the first, evenly."""
@@ -138,16 +150,15 @@ def linkit(_):
     for motor in zip(*told["q"], strict=True):
         low, high = min(motor), max(motor)
         knobs.append([(49 + 168 * (q - low) / (high - low), 0) for q in motor])
-    style = (f"@keyframes shown{{0%{{visibility:visible}}{100 / count + .05:.4f}%,100%{{visibility:hidden}}}}.f{{visibility:hidden;animation:shown {long}s step-end infinite}}.f:first-child{{visibility:visible}}"
-             f"@keyframes trail{{to{{stroke-dashoffset:-78}}}}.trail{{animation:trail {long}s linear infinite}}" + moves("tip", tips) + moves("one", knobs[0]) + moves("two", knobs[1]))
-    arms = "".join(shot(f"{k:03}", box, f' class="f" style="animation-delay:{long * k / count - long:.4f}s"') for k, box in enumerate(told["at"]))
+    style, arms = reel("", told["at"], long)
+    style += f"@keyframes trail{{to{{stroke-dashoffset:-78}}}}.trail{{animation:trail {long}s linear infinite}}" + moves("tip", tips) + moves("one", knobs[0]) + moves("two", knobs[1])
     eight = "M" + "L".join(f"{num(x)} {num(y)}" for x, y in told["path"][:-1]) + "Z"
     defs = ('<radialGradient id="glow"><stop offset="0" stop-color="#ff8a1f" stop-opacity=".34"/><stop offset=".55" stop-color="#8a5a3a" stop-opacity=".16"/><stop offset="1" stop-color="#ff7f00" stop-opacity="0"/></radialGradient>')
     knob = 'r="12" fill="#ff8a1f" stroke="#ffe2c2" stroke-width="2.5"'
     scene = f"""<ellipse cx="590" cy="190" rx="370" ry="270" fill="url(#glow)"/>
-{shot("base", told["base"])}
+{shot("", "base", told["base"])}
 <path d="{eight}" fill="none" stroke="#ff9d45" stroke-opacity=".6" stroke-width="2.4" stroke-dasharray="3 6"/>
-<g>{arms}</g>
+{arms}
 <path class="trail" d="{eight}" pathLength="100" fill="none" stroke="#ff8a1f" stroke-width="4.5" stroke-opacity=".92" stroke-linecap="round" stroke-dasharray="22 78" stroke-dashoffset="22"/>
 <circle class="tip" r="7.5" fill="#ff8a1f" stroke="#ffe2c2" stroke-width="2.5"/>
 <g font-family="{SANS}" font-size="22" font-weight="600" fill="#c3cddb"><text x="37" y="76">Motor 1</text><text x="37" y="154">Motor 2</text></g>
@@ -182,12 +193,14 @@ def intern(root):
                 "Your coding agent hands tasks to Antigravity, Codex, opencode, Copilot and Cursor at the same time; each works, and reports done.", style, defs)
 
 
-# --- the three that are pictures of the application --------------------------------------------------------------------
+# --- the three that are pictures: renders, and a window of the application --------------------------------------------------------------------
 
-def kirmen(root):
-    return card("Kirmen Studio", "Filament winding: G-code and 3D simulation",
-                picture(root / "medinsweb/public/assets/kirmen/kirmen_hero_2611_poster.jpg", (0, 50, 1280, 690)),
-                "Kirmen Studio's 3D simulation: a pressure vessel on the machine, its helical layers in yellow and a hoop layer in green being wound over them.", shade=.86)
+def kirmen(_):
+    """The loop at the top of Kirmen Studio's page, wound by the application's geometry and rendered for the site."""
+    told = json.loads((FILM / "kirmen-cut/film.json").read_text())
+    style, wound = reel("kirmen-cut", [told["box"]] * told["count"], 8)
+    return card("Kirmen Studio", "Filament winding: G-code and 3D simulation", shot("kirmen-cut", "base", (0, 0, W, H)) + wound,
+                "A gas tank turns on a filament winding machine while the carriage goes to and fro, laying black carbon fibre over it in a helical pattern.", style)
 
 
 def perfboard(root):
