@@ -1,75 +1,57 @@
 <p align="center"><img src="assets/header.svg" alt="Sinan Tüfekci: mechatronics engineer, robots end to end, from firmware and PCBs to control and the tools around them. Bit, a small white robot, flies in and lands on the letters of the name, peeks out from behind them, slides down, knocks on the four words from below so that they light up, flies a figure eight on its jetpack and dances beside the name." width="100%"></p>
 
-Mechatronics engineer building robots end-to-end: STM32 firmware, PCBs, control and the desktop tools around them.
+Currently at [medinstech](https://medinstech.com/en/) ([@medinstech](https://github.com/medinstech)), working on composite filament winding CAM & machines, medical rehabilitation and industrial robotics.
 
-Currently at [medinstech](https://medinstech.com) ([@medinstech](https://github.com/medinstech)), working on composite filament winding CAM & machines, medical rehabilitation and industrial robotics.
-
-MSc @ İKÇÜ · [medinstech.com](https://medinstech.com) · [LinkedIn](https://www.linkedin.com/in/sinantufekci) · [ORCID](https://orcid.org/0009-0009-8654-1628) · [Google Scholar](https://scholar.google.com/citations?user=j362ZEwAAAAJ)
+MSc @ İKÇÜ · [medinstech.com](https://medinstech.com/en/) · [LinkedIn](https://www.linkedin.com/in/sinantufekci) · [ORCID](https://orcid.org/0009-0009-8654-1628) · [Google Scholar](https://scholar.google.com/citations?user=j362ZEwAAAAJ) · <img src="https://komarev.com/ghpvc/?username=SinanTufekci&style=flat-square&label=profile+views&color=2f6feb" alt="profile views">
 
 ## Robotics, hardware & CAM
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://medinstech.com/kirmen/"><img src="assets/kirmen-studio.jpg" alt="Kirmen Studio: composite filament winding G-code generation and 3D simulation of a pressure vessel with polar, helical and hoop layers" width="100%"></a>
-      <br>
-      <b><a href="https://medinstech.com/kirmen/">Kirmen Studio</a></b><br>
-      Composite filament winding CAM and 3D simulation for Windows: hoop, helical and polar winding, coverage, angle, thickness, slip and head-reach verification, with Fanuc, Siemens, Mitsubishi, Heidenhain and ISO output.<br>
-      <a href="https://medinstech.com/kirmen/"><img src="https://img.shields.io/badge/web-medinstech.com%2Fkirmen-d97757?style=flat-square" alt="Kirmen Studio product page"></a> <img src="https://img.shields.io/badge/platform-Windows-0e639c?style=flat-square" alt="Windows desktop application">
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/medinstech/linkit-studio-releases"><img src="assets/linkit-studio.svg" alt="LinKit Studio: a five-bar mechanism tracing a figure eight, driven by a slider per motor" width="100%"></a>
-      <br>
-      <b><a href="https://github.com/medinstech/linkit-studio-releases">LinKit Studio</a></b><br>
-      Build a mechanism from LinKit parts on screen, then drive the machine you built. Free for Windows, macOS and Linux.<br>
-      <a href="https://github.com/medinstech/linkit-studio-releases/releases/latest"><img src="https://img.shields.io/github/v/release/medinstech/linkit-studio-releases?style=flat-square&label=release" alt="latest release of medinstech/linkit-studio-releases"></a> <a href="https://github.com/medinstech/linkit-studio-releases/commits"><img src="https://img.shields.io/github/last-commit/medinstech/linkit-studio-releases?style=flat-square&label=last%20commit" alt="last commit to medinstech/linkit-studio-releases"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/medinstech/cycloidgen"><img src="https://raw.githubusercontent.com/medinstech/cycloidgen/main/docs/banner.svg" alt="cycloidgen: a 15:1 cycloidal drive turning, the disc orbiting on its eccentric and rolling round the ring pins" width="100%"></a>
-      <br>
-      <b><a href="https://github.com/medinstech/cycloidgen">cycloidgen</a></b><br>
-      Parametric cycloidal drive generator: exact geometry, live 2D and 3D, design checks, and DXF, STEP, STL and PDF output. Desktop app, CLI and Python library.<br>
-      <a href="https://pypi.org/project/cycloidgen/"><img src="https://img.shields.io/pypi/v/cycloidgen?style=flat-square&label=pypi" alt="cycloidgen on PyPI"></a> <a href="https://github.com/medinstech/cycloidgen/commits"><img src="https://img.shields.io/github/last-commit/medinstech/cycloidgen?style=flat-square&label=last%20commit" alt="last commit to medinstech/cycloidgen"></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/medinstech/perfboard-studio"><img src="https://raw.githubusercontent.com/medinstech/perfboard-studio/main/docs/images/banner.svg" alt="Perfboard Studio: an NE555 astable built in the order its guide gives, until its LED blinks" width="100%"></a>
-      <br>
-      <b><a href="https://github.com/medinstech/perfboard-studio">Perfboard Studio</a></b><br>
-      Desktop EDA for perfboard, stripboard and solderless breadboard: a schematic goes in, and a placed, autorouted board comes out, checked by DRC and LVS, with a step-by-step build guide.<br>
-      <a href="https://pypi.org/project/perfboard-studio/"><img src="https://img.shields.io/pypi/v/perfboard-studio?style=flat-square&label=pypi" alt="perfboard-studio on PyPI"></a> <a href="https://github.com/medinstech/perfboard-studio/commits"><img src="https://img.shields.io/github/last-commit/medinstech/perfboard-studio?style=flat-square&label=last%20commit" alt="last commit to medinstech/perfboard-studio"></a>
-    </td>
-  </tr>
-</table>
+<a href="https://medinstech.com/en/kirmen/"><img align="right" src="assets/card-kirmen-studio.svg" width="415" alt="Kirmen Studio. Filament winding: G-code and 3D simulation. A pressure vessel on the machine, a hoop layer being wound over its helical layers."></a>
+
+**[Kirmen Studio](https://medinstech.com/en/kirmen/)**<br>
+Composite filament winding CAM and 3D simulation for Windows. Hoop, helical and polar winding, checked for coverage, angle, thickness, slip and head reach, with Fanuc, Siemens, Mitsubishi, Heidenhain and ISO output. Its [MCP server](https://github.com/medinstech/kirmen-studio-mcp) works with Claude Code and Antigravity.
+
+<a href="https://pypi.org/project/kirmen-studio-mcp/"><img src="https://img.shields.io/pypi/v/kirmen-studio-mcp?style=flat-square&label=mcp%20server&color=2f6feb" alt="kirmen-studio-mcp on PyPI"></a> <img src="https://img.shields.io/pepy/dt/kirmen-studio-mcp?style=flat-square&label=pypi%20downloads&color=2ea043" alt="total PyPI downloads of kirmen-studio-mcp"><br clear="all">&nbsp;
+
+<a href="https://github.com/medinstech/linkit-studio-releases"><img align="right" src="assets/card-linkit-studio.svg" width="415" alt="LinKit Studio. Build a mechanism, then drive the real one. The five-bar set on its orange grid plate takes the tool round a figure eight, a slider for each motor."></a>
+
+**[LinKit Studio](https://github.com/medinstech/linkit-studio-releases)**<br>
+Build a mechanism from LinKit parts on screen, then drive the machine you built. Free for Windows, macOS and Linux.
+
+<a href="https://github.com/medinstech/linkit-studio-releases/releases/latest"><img src="https://img.shields.io/github/v/release/medinstech/linkit-studio-releases?style=flat-square&label=release&color=2f6feb" alt="latest release of LinKit Studio"></a><br clear="all">&nbsp;
+
+<a href="https://github.com/medinstech/cycloidgen"><img align="right" src="assets/card-cycloidgen.svg" width="415" alt="cycloidgen. Cycloidal drives, from numbers to parts. A 15:1 cycloidal drive turning."></a>
+
+**[cycloidgen](https://github.com/medinstech/cycloidgen)**<br>
+Parametric cycloidal drive generator: exact geometry, live 2D and 3D, design checks, and DXF, STEP, STL and PDF output. Desktop app, CLI and Python library.
+
+<a href="https://pypi.org/project/cycloidgen/"><img src="https://img.shields.io/pypi/v/cycloidgen?style=flat-square&label=pypi&color=2f6feb" alt="cycloidgen on PyPI"></a> <img src="https://img.shields.io/pepy/dt/cycloidgen?style=flat-square&label=pypi%20downloads&color=2ea043" alt="total PyPI downloads of cycloidgen"> <a href="https://github.com/medinstech/cycloidgen/releases/latest"><img src="https://img.shields.io/github/downloads/medinstech/cycloidgen/total?style=flat-square&label=github%20downloads&color=2ea043" alt="downloads of the release files of medinstech/cycloidgen from GitHub"></a><br clear="all">&nbsp;
+
+<a href="https://github.com/medinstech/perfboard-studio"><img align="right" src="assets/card-perfboard-studio.svg" width="415" alt="Perfboard Studio. From a schematic to a soldered board. An NE555 blinker on perfboard in 3D, its LED blinking."></a>
+
+**[Perfboard Studio](https://github.com/medinstech/perfboard-studio)**<br>
+Desktop EDA for perfboard, stripboard and solderless breadboard. A schematic goes in, and a placed, autorouted board comes out, checked by DRC and LVS, with a step-by-step build guide.
+
+<a href="https://pypi.org/project/perfboard-studio/"><img src="https://img.shields.io/pypi/v/perfboard-studio?style=flat-square&label=pypi&color=2f6feb" alt="perfboard-studio on PyPI"></a> <img src="https://img.shields.io/pepy/dt/perfboard-studio?style=flat-square&label=pypi%20downloads&color=2ea043" alt="total PyPI downloads of perfboard-studio"> <a href="https://github.com/medinstech/perfboard-studio/releases/latest"><img src="https://img.shields.io/github/downloads/medinstech/perfboard-studio/total?style=flat-square&label=github%20downloads&color=2ea043" alt="downloads of the release files of medinstech/perfboard-studio from GitHub"></a><br clear="all">&nbsp;
 
 ## AI coding-agent tools
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/SinanTufekci/tabmancer"><img src="assets/tabmancer.svg" alt="tabmancer: a desktop dashboard of Claude Code, Antigravity and Codex sessions with their states, a 14-day token chart by project, and a live graph of two teams whose sessions send each other messages, one of them asking a question that you answer" width="100%"></a>
-      <br>
-      <b><a href="https://github.com/SinanTufekci/tabmancer">tabmancer</a></b><br>
-      A desktop (and terminal) dashboard for Claude Code, Antigravity and Codex sessions: see what each one is doing and which one waits for you, bring every session back where it left off after a reboot, run mixed-CLI teams on an interactive live graph, carry on past usage limits, and share your week with Wrapped every Friday. Try it with <code>uvx --from "tabmancer[desktop]" tabmancer --demo</code>.<br>
-      <a href="https://pypi.org/project/tabmancer/"><img src="https://img.shields.io/pypi/v/tabmancer?style=flat-square&label=pypi" alt="tabmancer on PyPI"></a> <a href="https://github.com/SinanTufekci/tabmancer/commits"><img src="https://img.shields.io/github/last-commit/SinanTufekci/tabmancer?style=flat-square&label=last%20commit" alt="last commit to SinanTufekci/tabmancer"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="52%" valign="middle">
-      <a href="https://github.com/SinanTufekci/agent-intern"><img src="https://raw.githubusercontent.com/SinanTufekci/agent-intern/main/assets/social-preview.svg" alt="agent-intern: your MCP host hands tasks to Antigravity, Codex, opencode, Copilot and Cursor, each line flowing while it works, until it reports done" width="100%"></a>
-    </td>
-    <td width="48%" valign="middle">
-      <b><a href="https://github.com/SinanTufekci/agent-intern">agent-intern</a></b><br><br>
-      One MCP server that lets Claude Code drive other coding CLIs as sub-agents: Gemini (Antigravity), Codex, Copilot, Cursor and opencode, plus experimental Grok, Kimi and Muse.<br><br>
-      <a href="https://pypi.org/project/agent-intern/"><img src="https://img.shields.io/pypi/v/agent-intern?style=flat-square&label=pypi" alt="agent-intern on PyPI"></a> <a href="https://github.com/SinanTufekci/agent-intern/commits"><img src="https://img.shields.io/github/last-commit/SinanTufekci/agent-intern?style=flat-square&label=last%20commit" alt="last commit to SinanTufekci/agent-intern"></a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/SinanTufekci/agent-intern"><img align="right" src="assets/card-agent-intern.svg" width="415" alt="agent-intern. One MCP server, other coding CLIs as sub-agents. Your agent hands tasks to Antigravity, Codex, opencode, Copilot and Cursor, and each reports done."></a>
+
+**[agent-intern](https://github.com/SinanTufekci/agent-intern)**<br>
+An MCP server that lets Claude Code or Antigravity hand work to Gemini (Antigravity), Codex, Copilot, Cursor and opencode as sub-agents, on the CLI logins you already have: second opinions, images, parallel swarms and review panels. Grok, Kimi and Muse are experimental.
+
+<a href="https://pypi.org/project/agent-intern/"><img src="https://img.shields.io/pypi/v/agent-intern?style=flat-square&label=pypi&color=2f6feb" alt="agent-intern on PyPI"></a> <img src="https://img.shields.io/pepy/dt/agent-intern?style=flat-square&label=pypi%20downloads&color=2ea043" alt="total PyPI downloads of agent-intern"><br clear="all">&nbsp;
+
+<a href="https://github.com/SinanTufekci/tabmancer"><img align="right" src="assets/card-tabmancer.svg" width="415" alt="tabmancer. Every coding-agent session in one window. Sessions as small robots, a team sending each other messages, one that needs you."></a>
+
+**[tabmancer](https://github.com/SinanTufekci/tabmancer)**<br>
+A desktop and terminal dashboard for Claude Code, Antigravity and Codex sessions: see which one waits for you, and bring them all back where they left off after a restart. Try it with made-up sessions:<br>
+`uvx --from "tabmancer[desktop]" tabmancer --demo`
+
+<a href="https://pypi.org/project/tabmancer/"><img src="https://img.shields.io/pypi/v/tabmancer?style=flat-square&label=pypi&color=2f6feb" alt="tabmancer on PyPI"></a> <img src="https://img.shields.io/pepy/dt/tabmancer?style=flat-square&label=pypi%20downloads&color=2ea043" alt="total PyPI downloads of tabmancer"> <a href="https://github.com/SinanTufekci/tabmancer/releases/latest"><img src="https://img.shields.io/github/downloads/SinanTufekci/tabmancer/total?style=flat-square&label=github%20downloads&color=2ea043" alt="downloads of the release files of SinanTufekci/tabmancer from GitHub"></a><br clear="all">&nbsp;
 
 ## What I work with
-
-<img src="https://skillicons.dev/icons?i=c,cpp,py,qt,godot,git,github" alt="C, C++, Python, Qt, Godot, Git, GitHub">
 
 - **Firmware & hardware:** STM32 / C++ firmware · CAN bus · motor control · KiCad PCB design
 - **Manufacturing:** composite filament winding CAM · CNC / G-code post-processors (Fanuc, Siemens Sinumerik, Mitsubishi, Heidenhain)
