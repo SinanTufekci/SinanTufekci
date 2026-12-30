@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" alt="Sinan Tüfekci: mechatronics engineer, robots end to end, from firmware and PCBs to control and the tools around them. Bit, a small white robot, flies in and lands on the letters of the name, peeks out from behind them, slides down, knocks on the four words from below so that they light up, flies a figure eight on its jetpack and dances beside the name." width="100%"></p>
+<p align="center"><img src="assets/header.svg" alt="Sinan Tüfekci: mechatronics engineer, robots end to end. Under the name, a line of code: build(&quot;robot&quot;, from_scratch=True). Tabmancer, a small white robot in a cape, rides its staff to the name, hops along the letters, looks out from behind them and writes small spells in the air, which become a chip, a circuit board, a turning gear that it rides, and a window with tabs." width="100%"></p>
 
 Currently at [medinstech](https://medinstech.com/en/) ([@medinstech](https://github.com/medinstech)), working on composite filament winding CAM & machines, medical rehabilitation and industrial robotics.
 
