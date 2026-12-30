@@ -43,7 +43,7 @@ An MCP server that lets Claude Code or Antigravity hand work to Gemini (Antigrav
 
 <a href="https://pypi.org/project/agent-intern/"><img src="https://img.shields.io/pypi/v/agent-intern?style=flat-square&label=pypi&color=2f6feb" alt="agent-intern on PyPI"></a> <img src="https://img.shields.io/pepy/dt/agent-intern?style=flat-square&label=pypi%20downloads&color=2ea043" alt="total PyPI downloads of agent-intern"><br clear="all">&nbsp;
 
-<a href="https://github.com/SinanTufekci/tabmancer"><img align="right" src="assets/card-tabmancer.svg" width="415" alt="tabmancer. Every coding-agent session in one window. Sessions as small robots, a team sending each other messages, one that needs you."></a>
+<a href="https://github.com/SinanTufekci/tabmancer"><img align="right" src="assets/card-tabmancer.svg" width="415" alt="tabmancer. Every coding-agent session in one window. Tabmancer, a small white robot in a cape, beside a team of sessions that send each other messages; one asks you a question, and a closed one comes back as the robot strikes with its staff."></a>
 
 **[tabmancer](https://github.com/SinanTufekci/tabmancer)**<br>
 A desktop and terminal dashboard for Claude Code, Antigravity and Codex sessions: see which one waits for you, and bring them all back where they left off after a restart. Try it with made-up sessions:<br>

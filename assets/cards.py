@@ -4,8 +4,8 @@ Each is 840 x 420, the project's name and one line at the bottom left, and above
 window of the application where there is one, and a drawing that moves as the real one does where there is not.
 Complete in every frame, and still for those who ask for less motion.
 
-usage: python assets/cards.py <folder with the projects' checkouts>
-(needs Pillow, for the pictures, and film/ for Kirmen Studio and LinKit Studio: see there)"""
+usage: python assets/cards.py <folder with the projects' checkouts> [names of the cards to draw]
+(needs Pillow, for the pictures; film/ for Kirmen Studio and LinKit Studio: see there; and tabmancer's desktop extra for its card)"""
 
 import base64
 import io
@@ -212,16 +212,13 @@ def perfboard(root):
 
 
 def tabmancer(root):
-    # what the crop cuts in two at its edges fades out, and the session that needs you asks for it
-    style = "@keyframes ask{0%{transform:scale(1);opacity:.9}70%,100%{transform:scale(1.35);opacity:0}}.ask{animation:ask 2.4s ease-out infinite}"
-    defs = """<radialGradient id="hide"><stop offset=".55" stop-color="#0d0d10"/><stop offset="1" stop-color="#0d0d10" stop-opacity="0"/></radialGradient>
-<linearGradient id="side"><stop offset=".4" stop-color="#0d0d10"/><stop offset="1" stop-color="#0d0d10" stop-opacity="0"/></linearGradient>"""
-    scene = picture(root / "tabmancer/docs/canvas-space.png", (400, 242, 1240, 662), light=1.45) + """<ellipse cx="620" cy="14" rx="105" ry="75" fill="url(#hide)"/><rect width="44" height="420" fill="url(#side)"/>
-<g transform="translate(430 82)"><circle class="ask" r="29" fill="none" stroke="#ff5a4f" stroke-width="2.5"/></g>
-<g class="moving" fill="#c9fff0">""" + "".join(f"""<circle r="5" opacity="0"><animateMotion path="{path}" dur="{long}s" begin="{late}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="{long}s" begin="{late}s" repeatCount="indefinite"/></circle>"""
-                                                  for path, long, late in (("M142 94L252 160", 2.2, 0), ("M304 158L408 96", 2.6, 0.9), ("M146 266L252 194", 3.0, 1.6))) + "</g>"
+    sys.path[:0] = [str(root / "tabmancer" / "scripts"), str(root / "tabmancer" / "src")]
+    import card_tabmancer
+
+    defs, scene = card_tabmancer.scene()
     return card("tabmancer", "Every coding-agent session in one window", scene,
-                "tabmancer's Space view: sessions as small robots, a team of them sending each other messages, and one that needs you.", style, defs, shade=.97)
+                "Tabmancer, a small white robot in a cape, stands beside a team of coding-agent sessions, each a small face. They send each other messages, one asks "
+                "you a question and has your answer, and one that was closed comes back as the robot strikes with its staff.", defs=defs)
 
 
 CARDS = {"kirmen-studio": kirmen, "linkit-studio": linkit, "cycloidgen": cycloidgen, "perfboard-studio": perfboard, "agent-intern": intern, "tabmancer": tabmancer}
@@ -229,7 +226,8 @@ CARDS = {"kirmen-studio": kirmen, "linkit-studio": linkit, "cycloidgen": cycloid
 if __name__ == "__main__":
     if touches() > 0.05:
         sys.exit(f"the disc misses its pins by {touches():.3f}")
-    for name, draw in CARDS.items():
+    for name in sys.argv[2:] or CARDS:
+        draw = CARDS[name]
         out = HERE / f"card-{name}.svg"
         out.write_text(draw(Path(sys.argv[1])), encoding="utf-8", newline="\n")
         print(f"{out.name}  {out.stat().st_size / 1024:.0f} KB")
